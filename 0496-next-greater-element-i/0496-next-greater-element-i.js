@@ -3,23 +3,28 @@
  * @param {number[]} nums2
  * @return {number[]}
  */
-var nextGreaterElement = function(nums1, nums2) {
-    let nge = {};
+var nextGreaterElement = function(nums1, arr) {
+    let ngeMap = {};
     let stack = [];
-    for (let i = nums2.length - 1; i >= 0; i--) {
-       while(stack.length > 0 && stack[stack.length-1] < nums2[i]){
+    // Step 1: Traverse from right to left
+    for (let i = arr.length - 1; i >= 0; i--) {
+        // Step 2: Pop smaller elements
+        while (stack.length > 0 && stack[stack.length - 1] < arr[i]) {
             stack.pop();
-       }
-       if(stack.length > 0){
-           nge[nums2[i]] = stack[stack.length-1];
-       }else{
-           nge[nums2[i]] = -1;
-       }
-    stack.push(nums2[i]);
+        }
+        // Step 3: Find next greater element
+        if (stack.length > 0) {
+            ngeMap[arr[i]] = stack[stack.length - 1];
+        } else {
+            ngeMap[arr[i]] = -1;
+        }
+        // Step 4: Push current element
+        stack.push(arr[i]);
     }
+    // Step 5: Build the answer
     let ans = [];
-    for (let i = 0; i < nums1.length; i++) {
-         ans.push(nge[nums1[i]])
+    for (let num of nums1) {
+        ans.push(ngeMap[num]);
     }
     return ans;
 };
