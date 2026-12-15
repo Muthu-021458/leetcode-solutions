@@ -12,7 +12,6 @@ var longestCommonPrefix = function(str) {
             }
         }
         ++x;
-            
     }
     return str[0];
 };
