@@ -11,12 +11,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0503-next-greater-element-ii](https://github.com/Muthu-021458/leetcode-solutions/tree/master/0503-next-greater-element-ii) |
 | [0739-daily-temperatures](https://github.com/Muthu-021458/leetcode-solutions/tree/master/0739-daily-temperatures) |
 | [0994-rotting-oranges](https://github.com/Muthu-021458/leetcode-solutions/tree/master/0994-rotting-oranges) |
+| [1295-find-numbers-with-even-number-of-digits](https://github.com/Muthu-021458/leetcode-solutions/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1480-running-sum-of-1d-array](https://github.com/Muthu-021458/leetcode-solutions/tree/master/1480-running-sum-of-1d-array) |
 ## Math
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/Muthu-021458/leetcode-solutions/tree/master/0002-add-two-numbers) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Muthu-021458/leetcode-solutions/tree/master/0150-evaluate-reverse-polish-notation) |
+| [1295-find-numbers-with-even-number-of-digits](https://github.com/Muthu-021458/leetcode-solutions/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1323-maximum-69-number](https://github.com/Muthu-021458/leetcode-solutions/tree/master/1323-maximum-69-number) |
 ## Stack
 |  |
