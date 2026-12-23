@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0002-add-two-numbers](https://github.com/Muthu-021458/leetcode-solutions/tree/master/0002-add-two-numbers) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Muthu-021458/leetcode-solutions/tree/master/0150-evaluate-reverse-polish-notation) |
+| [1323-maximum-69-number](https://github.com/Muthu-021458/leetcode-solutions/tree/master/1323-maximum-69-number) |
 ## Stack
 |  |
 | ------- |
@@ -86,4 +87,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1480-running-sum-of-1d-array](https://github.com/Muthu-021458/leetcode-solutions/tree/master/1480-running-sum-of-1d-array) |
+## Greedy
+|  |
+| ------- |
+| [1323-maximum-69-number](https://github.com/Muthu-021458/leetcode-solutions/tree/master/1323-maximum-69-number) |
 <!---LeetCode Topics End-->
