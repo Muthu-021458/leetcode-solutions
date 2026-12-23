@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0503-next-greater-element-ii](https://github.com/Muthu-021458/leetcode-solutions/tree/master/0503-next-greater-element-ii) |
 | [0739-daily-temperatures](https://github.com/Muthu-021458/leetcode-solutions/tree/master/0739-daily-temperatures) |
 | [0994-rotting-oranges](https://github.com/Muthu-021458/leetcode-solutions/tree/master/0994-rotting-oranges) |
+| [1480-running-sum-of-1d-array](https://github.com/Muthu-021458/leetcode-solutions/tree/master/1480-running-sum-of-1d-array) |
 ## Math
 |  |
 | ------- |
@@ -81,4 +82,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/Muthu-021458/leetcode-solutions/tree/master/0141-linked-list-cycle) |
+## Prefix Sum
+|  |
+| ------- |
+| [1480-running-sum-of-1d-array](https://github.com/Muthu-021458/leetcode-solutions/tree/master/1480-running-sum-of-1d-array) |
 <!---LeetCode Topics End-->
